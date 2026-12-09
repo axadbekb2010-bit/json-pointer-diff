@@ -60,8 +60,8 @@ An ordered list of add, remove, and replace changes. Arrays are compared by inde
 ## Library
 
 ```js
-import { run } from './index.mjs';
-const result = await run({"before":{"a":1,"x/y":2},"after":{"a":3,"z":0}});
+import { run } from "./index.mjs";
+const result = await run({ before: { a: 1, "x/y": 2 }, after: { a: 3, z: 0 } });
 ```
 
 The CLI accepts a UTF-8 JSON file path as its only argument, or reads JSON from standard input. It writes JSON to stdout. Invalid input produces an error on stderr and exit code 1. It does not modify input files.
